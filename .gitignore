@@ -1,0 +1,25 @@
+# Local accounts, edits and secrets
+*.db
+*.db-*
+*.sqlite*
+DATA/users.txt
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
