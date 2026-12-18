@@ -1,0 +1,5 @@
+bcrypt>=4,<6
+pandas>=2.2,<4
+requests>=2.32,<3
+streamlit>=1.42,<2
+pytest>=8,<10
