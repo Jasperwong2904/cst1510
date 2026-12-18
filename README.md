@@ -6,7 +6,14 @@ The included snapshot contains **500 earthquakes** from 30 October to 10 Novembe
 
 ## Run locally
 
-Use Python 3.12. Clone the repository or download and extract the ZIP. Open a terminal in the folder containing `main.py`. The first installation needs internet access.
+Use Python 3.12. The first installation needs internet access. If you have Git, open a terminal and run the following commands.
+
+```sh
+git clone https://github.com/Jasperwong2904/cst1510.git
+cd cst1510
+```
+
+You can also use **Code → Download ZIP** on GitHub. Extract it and open a terminal in the folder containing `main.py`.
 
 ### Windows PowerShell
 
